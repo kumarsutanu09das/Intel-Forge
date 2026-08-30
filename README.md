@@ -3,7 +3,7 @@
 # 🕵️‍♂️ Intel-Forge
 ### *Next-Gen Multi-Modal Criminal Network Analysis & Autonomous Intelligence Platform*
 
-[![SIH 2024](https://img.shields.io/badge/Smart_India_Hackathon-2024-FF9933?style=for-the-badge&logo=hackerearth&logoColor=white)](https://sih.gov.in/)
+[![SIH 2026](https://img.shields.io/badge/Smart_India_Hackathon-2026-FF9933?style=for-the-badge&logo=hackerearth&logoColor=white)](https://sih.gov.in/)
 [![Problem Statement](https://img.shields.io/badge/Problem_Statement-26189-138808?style=for-the-badge&logo=white)](#)
 [![Environment](https://img.shields.io/badge/Environment-Air--Gapped%20Secure-000080?style=for-the-badge&logo=shield&logoColor=white)](#)
 [![License](https://img.shields.io/badge/License-Proprietary%20%2F%20MHA%20Use-red?style=for-the-badge)](#)
@@ -463,7 +463,7 @@ npm run start
 
 ---
 
-## 🏆 Smart India Hackathon (SIH 2024)
+## 🏆 Smart India Hackathon (SIH 2026)
 
 * **Problem Statement ID**: `26189`
 * **Theme**: Security & Surveillance / Law Enforcement
