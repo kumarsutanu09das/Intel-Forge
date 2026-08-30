@@ -6,7 +6,7 @@
 [![SIH 2026](https://img.shields.io/badge/Smart_India_Hackathon-2026-FF9933?style=for-the-badge&logo=hackerearth&logoColor=white)](https://sih.gov.in/)
 [![Problem Statement](https://img.shields.io/badge/Problem_Statement-26189-138808?style=for-the-badge&logo=white)](#)
 [![Environment](https://img.shields.io/badge/Environment-Air--Gapped%20Secure-000080?style=for-the-badge&logo=shield&logoColor=white)](#)
-[![License](https://img.shields.io/badge/License-Proprietary%20%2F%20MHA%20Use-red?style=for-the-badge)](#)
+[![License](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)](#)
 
 <br/>
 
@@ -31,7 +31,7 @@
 
 ## 📖 Executive Summary
 
-**Intel-Forge** is an advanced, fully sovereign criminal network analysis workflow engineered from the ground up for high-security, **air-gapped environments** under the supervision of the **Ministry of Home Affairs (MHA)** and law enforcement agencies.
+**Intel-Forge** is an advanced, fully sovereign criminal network analysis workflow engineered from the ground up for high-security, **air-gapped environments** and law enforcement agencies, developed as a solution for the **Smart India Hackathon (SIH)** problem statement under the **Ministry of Home Affairs (MHA)**.
 
 In contemporary criminal investigations, intelligence is fragmented across heterogeneous, multi-modal sources—such as handwritten First Information Reports (FIRs), chargesheets, Call Detail Records (CDR), forensic witness testimonies, and surveillance CCTV footage. **Intel-Forge** bridges these silos through a unified AI intelligence pipeline:
 1. Ingesting and digitizing unstructured documents with state-of-the-art **OCR & Document Parsing**.
@@ -467,7 +467,7 @@ npm run start
 
 * **Problem Statement ID**: `26189`
 * **Theme**: Security & Surveillance / Law Enforcement
-* **Target Ministry**: Ministry of Home Affairs (MHA) / State Police Intelligence Wings
+* **Problem Statement Organization**: Ministry of Home Affairs (MHA)
 * **Team**: **Intel-Forge Team** (Lead: *Sutanu Kumar Das*)
 
 ---
